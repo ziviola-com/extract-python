@@ -1,0 +1,31 @@
+[tool.poetry]
+name = "ziviola-extract"
+version = "0.1.0"
+description = "Official Python SDK for the Ziviola Extract API"
+authors = ["Ziviola <sdk@ziviola.com>"]
+license = "MIT"
+readme = "README.md"
+homepage = "https://github.com/ziviola-com/extract-python"
+repository = "https://github.com/ziviola-com/extract-python"
+keywords = ["ziviola", "extract", "document", "markdown", "sdk"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Developers",
+]
+packages = [{ include = "ziviola_extract" }]
+
+[tool.poetry.dependencies]
+python = ">=3.9"
+httpx = ">=0.25.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
